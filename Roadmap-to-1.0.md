@@ -11,6 +11,10 @@
 * Add feature toggles lib http://blog.risingstack.com/continuous-deployment-of-node-js-applications/
 * Any other small update
 
+0.6.5
+
+* Login and Signup Client Side
+
 0.7.0
 
 * Replace Lout with Swagger.io
@@ -23,7 +27,7 @@
 * Add a staging Dockerfile that contains nginx, Mongo and Rutha
 * Add a staging virtualized box that contains nginx, Mongo and Rutha
 
-After this will take a break and focus on the experimental rutha.net
+After this will take a break and focus on the experimental rutha.net or explore ES6 / TypeScript integration where it makes sense.
 
 Thanks,
 Rogelio
