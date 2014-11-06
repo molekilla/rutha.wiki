@@ -1,6 +1,7 @@
 ## 0.5.0
 
 * Bump to Angular 1.3.0 and Hapi 7.0.0
+* Add jsdoc (nice to have for Brackets users)
 * Enabled Azure Website ready deployment by adding a server.js in parent
 * Any other small update
 
