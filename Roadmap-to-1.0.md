@@ -1,12 +1,12 @@
 ## 0.6.x
 
+* Replace Lout with Hapi Swagger https://github.com/glennjones/hapi-swagger
 * Add jsdoc (nice to have for Brackets users)
 * Complete authentication feature (create, login, reset, navbar partial) 
 * Add feature toggles lib http://blog.risingstack.com/continuous-deployment-of-node-js-applications/
 
 ## 0.7.0
 
-* Replace Lout with Hapi Swagger https://github.com/glennjones/hapi-swagger
 * Add xsslint https://github.com/jenseng/xsslint
 * Add jscs https://github.com/jscs-dev/grunt-jscs
 
