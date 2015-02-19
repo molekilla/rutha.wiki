@@ -9,7 +9,8 @@
 
 ## 0.7.0 
 
-* Add [Babel](https://babeljs.io/docs/usage/cli/) as ES6 option (es6: "on") in Gruntfile.js. UI only as implementing this for Node (server side) is not ideal. The "compile first" mentality of VisualStudio.NET/Java for NodeJS is something I'm not ready.
+* Add [Babel](https://babeljs.io/docs/usage/cli/) as ES6 option for Node files (no Angular yet).
+* Change to original [Jasmine NPM](http://jasmine.github.io/2.0/node.html) for service. 
 
 ## 0.8.0
 
