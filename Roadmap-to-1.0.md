@@ -12,7 +12,7 @@
 * Add [Babel](https://babeljs.io/docs/usage/cli/) as ES6 option for Node files (no Angular yet).
 * Change to original [Jasmine NPM](http://jasmine.github.io/2.0/node.html) for service. 
 
-## 1.0.0
+## 1.0.0 (Done)
 
 * Add feature toggles with existing nconf / rutha utils
 * Deprecate autosync
