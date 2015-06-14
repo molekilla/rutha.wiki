@@ -18,12 +18,6 @@
 * Deprecate autosync
 * Add xsslint https://github.com/jenseng/xsslint
 
-## 2.0.0
-
-* Typescript 1.5 for client side
-* Focus on creating Angular 2.0 samples
-* Continue work on security http://blog.risingstack.com/node-js-security-tips/
-* Complete authentication feature (create, login, reset, navbar partial) 
 
 
 Thanks,
